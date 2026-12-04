@@ -1,7 +1,7 @@
 <header>
 <div align = center>
 
-# ☁️ Olá! I'm Kim, the Cloud Nerd
+# ☁️ Olá! I'm Kim, Cloud Nerd
 
 I build clouds for a living at [Nuvem Cloud](https://nuvemcloud.com).  
 The digital kind. The rainy ones I leave to the Dutch weather 🌧️  
