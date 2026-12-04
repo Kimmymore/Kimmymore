@@ -1,22 +1,27 @@
 <header>
 <div align = center>
 
-# 🙋🏼‍♀️ Hi! It's me, Kim
+# ☁️ Olá! I'm Kim, the Cloud Nerd
+
+I build clouds for a living at [Nuvem Cloud](https://nuvemcloud.com).  
+The digital kind. The rainy ones I leave to the Dutch weather 🌧️  
+*Dutch precision, Brazilian soul* 🇳🇱 🇧🇷
 
 <br>
 
 [![LinkedIn](https://img.shields.io/badge/Linkedin-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kimwillemse)
+[![Nuvem Cloud](https://img.shields.io/badge/nuvemcloud.com-0B1F3A?logo=icloud&logoColor=white)](https://nuvemcloud.com)
 
 <br>
 
-<div style="display: flex; justify-content: space-around; align-items: center;">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Microsoft_Azure.svg/1920px-Microsoft_Azure.svg.png" alt="Microsoft Azure" width="50" height="50">
+<img src="assets/azure.svg" alt="Microsoft Azure" height="60">
 &nbsp; &nbsp; &nbsp; &nbsp;
-    <img src="https://www.pngplay.com/wp-content/uploads/3/Amazon-Web-Services-AWS-Logo-Transparent-PNG.png" alt="Amazon Web Services" width="70" height="50">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/aws-dark.svg">
+  <img src="assets/aws.svg" alt="Amazon Web Services" height="60">
+</picture>
 &nbsp; &nbsp; &nbsp; &nbsp;
-    <img src="[https://firebasestorage.googleapis.com/v0/b/standards-site-beta.appspot.com/o/documents%2F4a24m5t0li5%2Fantwtl4lq0z%2FHc%20Terraform%20on%20black.svg?alt=media&token=e8534e4c-8ed1-4a2c-a0af-26db112171fd](https://www.datocms-assets.com/2885/1774296234-product_identity_tf.svg)" alt="Terraform" width="150" height="75">
-&nbsp; &nbsp; &nbsp; &nbsp;
-</div>
+<img src="assets/terraform.svg" alt="Terraform" height="60">
 
 <br>
 
@@ -25,25 +30,39 @@
 </header>
 
 ## About me
-I'm Kim, on GitHub known as Kimmymore.  
-I'm a cloud infra specialist based in Amsterdam, The Netherlands.  
-I'm most familiar with Microsoft Azure, but also know my way around on Amazon AWS.  
-When it comes to infrastructure as code I'm on team Terraform.  
 
+I'm Kim (Kimmymore on GitHub), a cloud platform architect and engineer based in Amsterdam.
+Through my company Nuvem Cloud I design, build and optimize cloud platforms on Azure and AWS, for clients in the Netherlands and abroad.
 
-I focus on cloud infrastructure with an application modernization mindset. I prefer PaaS and containerized solutions over good ol' VM's.  
-I've noticed that infra engineers and application developers often don't understand each other well, so I like to bridge that gap. Because I believe that cloud infrastructure and application code need to be well integrated with and adjusted to each other to get the best results I'm also interested in knowing more about application development. Not only when it comes to code languages, but also workflow principles and design.  
-When cloud infrastructure and application code are working together we can lower the costs, limit the impact on the environment (by using less computing power) and give developers freedom to develop, while still keeping the environment secure.  
+I love the combination of designing and building most. That's why I use cloud nerd instead of engineer or architect. 
+
+Sometimes I start with a fresh Azure tenant or AWS Organization and build a landing zone from scratch. Other times I walk into an environment that grew messy over the years and make it workable again: cleaning things up, cutting costs and automating what people still do by hand. Either way the goal is the same, a platform that's easy to use. Seeing things get better is what makes me happy.
+
+The technical side is only half the job. I also coach teams, translate between engineers and stakeholders, and make sure the platform still makes sense after I leave.
+
+## What I work on
+
+- Designing and building landing zones across Azure and AWS
+- Infrastructure as Code, mostly with Terraform
+- CI/CD pipelines that make deploying easy like a sunday morning
+- Cloud governance, security and cost control that doesn't get in the way of developers
+- Team enablement, so your people own the platform
+
+I've done this for companies in energy, fintech, healthcare, transportation and the public sector. I especially enjoy working with startups, scale-ups and SMBs that need hands-on cloud work and clear communication, without hiring a big consultancy.
+
+## Ask me about
+
+Building a cloud platform from scratch, cleaning up one that grew messy, getting Terraform to behave at scale, or how to set up Azure or AWS so it stays secure and affordable.
+
+## Fun fact
+
+Nuvem means cloud in Portuguese. Brazil is my second home and never get tired of going there 🌴  
+I speak Dutch, English and Portuguese, and get by in German, Spanish and French.
 
 ---
 
-## I'm currently learning
-I'm currently learning webapp development with Python and Flask!
+<div align = center>
 
-## Ask me about
-Ask me about cloud infrastructure and how to use it in an optimal way, how to efficiently deploy to Azure and AWS, how to secure your cloud environment and how to design a cloud environment that meets your needs. 
+Want to work together? Find me at [nuvemcloud.com](https://nuvemcloud.com) or on [LinkedIn](https://www.linkedin.com/in/kimwillemse).
 
-## Fun fact
-Though based in The Netherlands I call Brazil my second home (who knows someday first). I love to travel and explore the world, but Brazil caught my heart in a different way. I prefer to spend a couple of months a year there, especially during the cold Dutch winter ❄️  
-I also speak fluent Portuguese! 🇧🇷  
-Oh, and palm trees always make me happy! 🌴  
+</div>
