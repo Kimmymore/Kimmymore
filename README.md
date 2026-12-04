@@ -31,7 +31,7 @@ The digital kind. The rainy ones I leave to the Dutch weather 🌧️
 
 ## About me
 
-I'm Kim (Kimmymore on GitHub), a cloud platform architect and engineer based in Amsterdam.
+I'm Kim, a cloud platform engineer based in Amsterdam.
 Through my company Nuvem Cloud I design, build and optimize cloud platforms on Azure and AWS, for clients in the Netherlands and abroad.
 
 I love the combination of designing and building most. That's why I use cloud nerd instead of engineer or architect. 
